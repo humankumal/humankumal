@@ -8,7 +8,6 @@ import {
   Hotel,
   Smile,
   LayoutGrid,
-  Lightbulb,
   Workflow,
   Rocket,
   Sparkles,
@@ -37,7 +36,6 @@ const COVER: Record<string, { Icon: LucideIcon; accent: "amber" | "teal" }> = {
   propertyos: { Icon: Building2, accent: "amber" },
   hotelos: { Icon: Hotel, accent: "teal" },
   luxefloor: { Icon: LayoutGrid, accent: "amber" },
-  lanternfall: { Icon: Lightbulb, accent: "teal" },
   "n8n-automation": { Icon: Workflow, accent: "amber" },
 };
 

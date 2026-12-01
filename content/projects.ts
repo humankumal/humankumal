@@ -126,17 +126,6 @@ export const projects: Project[] = [
     status: "demo",
   },
   {
-    id: "lanternfall",
-    title: "Lanternfall",
-    description:
-      "A personal portfolio build that explores what a modern, story-driven web product can look and feel like when design, narrative, and interaction are considered from the start.",
-    disciplines: ["Web App", "Strategy"],
-    tech: ["Next.js", "Design", "Web App"],
-    image: "",
-    href: "#",
-    status: "demo",
-  },
-  {
     id: "n8n-automation",
     title: "n8n Automation Systems",
     description:
